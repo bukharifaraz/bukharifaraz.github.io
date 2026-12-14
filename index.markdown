@@ -6,6 +6,11 @@ layout: home
 author_profile: true
 ---
 <p>
+  This is not an academic or professional portfolio. 
+</p>
+
+  <hr>
+<p>
 As <a href='https://www.rekhta.org/poets/jigar-moradabadi/all'> Jigar Muradabaadi </a> said:
 </p>
 <p>
