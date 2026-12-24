@@ -10,10 +10,18 @@ tags: ghazal
 <style>
 .couplet {
   cursor: pointer;
-  margin: 0;
+  margin: 0 0 12px 0;
   padding: 0;
 }
 
+.couplet:hover {
+  opacity: 0.8;
+}
+
+  /* Equal spacing between the heading and first couplet */
+.page__content > .couplet:first-of-type {
+  margin-top: 12px;
+}
 .couplet:hover {
   opacity: 0.8;
 }
@@ -37,7 +45,7 @@ tags: ghazal
   color: #333;
 }
 </style>
-.
+
 <div class="couplet" onclick="toggleMeaning(this)">
   अहले-दिल तो अपनों की, बे-रुख़ी से हारेंगे !<br>
   ये दरख़्त धूपों के, तीरगी से हारेंगे !
