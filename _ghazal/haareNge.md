@@ -10,6 +10,8 @@ tags: ghazal
 <style>
 .couplet {
   cursor: pointer;
+  margin: 0;
+  padding: 0;
 }
 
 .couplet:hover {
@@ -18,8 +20,8 @@ tags: ghazal
 
 .word-meaning {
   display: none;
-  margin: 8px 0 22px;
-  padding: 10px 14px;
+  margin: 5px 0 14px;
+  padding: 8px 12px;
   border-left: 2px solid #aaa;
   background: #f8f8f8;
   font-size: 0.9em;
