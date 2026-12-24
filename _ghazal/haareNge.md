@@ -46,7 +46,7 @@ tags: ghazal
   <strong>दरख़्त (Darakht):</strong> Tree.<br>
   <strong>तीरगी (Teergi):</strong> Darkness; gloom; absence of light.
 </div>
-.<br>
+.
 <div class="couplet" onclick="toggleMeaning(this)">
   ऐसे नर्म रेशों से, ये बुनी है शह-रग भी ;<br>
   जो महीन शीशे की, नाज़ुकी से हारेंगे !
@@ -57,7 +57,7 @@ tags: ghazal
   <strong>महीन (Maheen):</strong> Fine; extremely delicate or thin.<br>
   <strong>नाज़ुकी (Nazuki):</strong> Delicacy; fragility; tenderness.
 </div>
-.<br>
+.
 <div class="couplet" onclick="toggleMeaning(this)">
   बात बंद रखने से, होगा क्या तुम्हें हासिल ;<br>
   हारने को बोलो तुम, हम ख़ुशी से हारेंगे !!
@@ -66,7 +66,7 @@ tags: ghazal
   <strong>हासिल (Haasil):</strong> Gain; achievement; what one obtains.<br>
   <strong>ख़ुशी (Khushi):</strong> Happiness; pleasure; willingness.
 </div>
-.<br>
+.
 <div class="couplet" onclick="toggleMeaning(this)">
   कर ली आहो-ज़ारी भी, ज़ोर-आज़मा बैठे ;<br>
   जो बचा है वो सब अब, ख़ामुशी से हारेंगे !
@@ -76,7 +76,7 @@ tags: ghazal
   <strong>ज़ोर-आज़माई (Zor-Azmai):</strong> Exertion of strength; strenuous effort; struggle.<br>
   <strong>ख़ामुशी (Khamoshi):</strong> Silence; stillness; wordlessness.
 </div>
-.<br>
+.
 <div class="couplet" onclick="toggleMeaning(this)">
   हम तो अपनी मर्ज़ी से, दौड़ में नहीं शामिल ;<br>
   क्या किसी से जीतेंगे, क्या किसी से हारेंगे !
@@ -85,7 +85,7 @@ tags: ghazal
   <strong>मर्ज़ी (Marzi):</strong> Will; choice; personal desire.<br>
   <strong>शामिल (Shaamil):</strong> Included; participating; taking part.
 </div>
-.<br>
+.
 <div class="couplet" onclick="toggleMeaning(this)">
   ये जो रोज़ दुनिया को, जीतने निकलते हैं ;<br>
   देखना सभी इक दिन, ज़िंदगी से हारेंगे !
@@ -93,7 +93,7 @@ tags: ghazal
 <div class="word-meaning">
   <strong>ज़िंदगी (Zindagi):</strong> Life; existence.
 </div>
-.<br>
+.
 <div class="couplet" onclick="toggleMeaning(this)">
   हुस्न क्या करेगा हाँ, उँगलिया कटा देगा ;<br>
   क़हत फिर भी यूसुफ़ की, अक़्ल ही से हारेंगे !
@@ -104,7 +104,7 @@ tags: ghazal
   <strong>यूसुफ़ (Yusuf):</strong> Prophet Joseph; an allusion to his extraordinary beauty and wisdom in the Quran.<br>
   <strong>अक़्ल (Aql):</strong> Intellect; reason; intelligence.
 </div>
-.<br>
+.
 <div class="couplet" onclick="toggleMeaning(this)">
   शे'र-ए-ज़हर-ख़ुर्दा बस, अब फ़राज़ कहते हैं ;<br>
   दोस्तों को ये अपनी, बे-हिसी से हारेंगे !
@@ -114,7 +114,7 @@ tags: ghazal
   <strong>ज़हर-ख़ुर्दा (Zahr-Khurda):</strong> Poisoned; having consumed poison. Metaphorically, steeped in bitterness or poisoned by experience.<br>
   <strong>बे-हिसी (Be-Hissi):</strong> Insensitivity; emotional numbness; inability or unwillingness to feel.
 </div>
-.<br>
+.
 <script>
 function toggleMeaning(couplet) {
   const meaning = couplet.nextElementSibling;
