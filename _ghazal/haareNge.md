@@ -53,7 +53,7 @@ tags: ghazal
 </div>
 <div class="word-meaning">
   <strong>रेशे (Reshe):</strong> Fibres; delicate threads.<br>
-  <strong>शह-रग (Shah-Rag):</strong> A major blood vessel; metaphorically, one's lifeline.<br>
+  <strong>शह-रग (Shah-Rag):</strong> Jugular vein, metaphorically, one's lifeline.<br>
   <strong>महीन (Maheen):</strong> Fine; extremely delicate or thin.<br>
   <strong>नाज़ुकी (Nazuki):</strong> Delicacy; fragility; tenderness.
 </div>
