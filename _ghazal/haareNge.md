@@ -35,7 +35,7 @@ tags: ghazal
   color: #333;
 }
 </style>
-
+<br>.
 <div class="couplet" onclick="toggleMeaning(this)">
   अहले-दिल तो अपनों की, बे-रुख़ी से हारेंगे !<br>
   ये दरख़्त धूपों के, तीरगी से हारेंगे !
@@ -55,7 +55,7 @@ tags: ghazal
   <strong>रेशे (Reshe):</strong> Fibres; delicate threads.<br>
   <strong>शह-रग (Shah-Rag):</strong> Jugular vein, metaphorically, one's lifeline.<br>
   <strong>महीन (Maheen):</strong> Fine; extremely delicate or thin.<br>
-  <strong>नाज़ुकी (Nazuki):</strong> Delicacy; fragility; tenderness.
+  <strong>नाज़ुकी (Nazuki):</strong> Delicacy; fragility; 
 </div>
 .
 <div class="couplet" onclick="toggleMeaning(this)">
@@ -82,7 +82,6 @@ tags: ghazal
   क्या किसी से जीतेंगे, क्या किसी से हारेंगे !
 </div>
 <div class="word-meaning">
-  <strong>मर्ज़ी (Marzi):</strong> Will; choice; personal desire.<br>
   <strong>शामिल (Shaamil):</strong> Included; participating; taking part.
 </div>
 .
@@ -99,9 +98,8 @@ tags: ghazal
   क़हत फिर भी यूसुफ़ की, अक़्ल ही से हारेंगे !
 </div>
 <div class="word-meaning">
-  <strong>हुस्न (Husn):</strong> Beauty; physical attractiveness.<br>
   <strong>क़हत (Qahat):</strong> Famine; severe scarcity of food.<br>
-  <strong>यूसुफ़ (Yusuf):</strong> Prophet Joseph; an allusion to his extraordinary beauty and wisdom in the Quran.<br>
+  <strong>यूसुफ़ (Yusuf):</strong> Prophet Joseph; an allusion to his extraordinary beauty and wisdom in the <a href="https://quran.com/yusuf/31">Quran</a><br>
   <strong>अक़्ल (Aql):</strong> Intellect; reason; intelligence.
 </div>
 .
