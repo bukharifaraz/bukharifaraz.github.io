@@ -38,7 +38,7 @@ Over time, scholars further refined their authentication criteria, attempting to
 Even today, Muslim and non-Muslim <a href="https://en.wikipedia.org/wiki/List_of_contemporary_Islamic_scholars">scholars</a> continue to debate and reassess the authenticity, historical reliability, and transmission of Hadith.
 </p>
 <p>
-Now consider Neem Karoli Baba, who passed away in September 1973. It has been just over five decades since his death. His followers still have an ample opportunity to undertake a similar exercise: document his purported teachings and miracles, trace their sources, scrutinise the credibility of those reporting them, and distinguish verifiable accounts from exaggerations and fabrications.
+Now consider <a href="https://en.wikipedia.org/wiki/Neem_Karoli_Baba">Neem Karoli Baba</a>, who passed away in September 1973. It has been just over five decades since his death. His followers still have an ample opportunity to undertake a similar exercise: document his purported teachings and miracles, trace their sources, scrutinise the credibility of those reporting them, and distinguish verifiable accounts from exaggerations and fabrications.
 </p>
 <p>
 If they genuinely believe in the authenticity of his teachings and miracles, they need not wait for Dhruv Rathee or anyone else to investigate them. They can put their own claims through the same kind of scrutiny. After all, establishing the credibility of a claim should be the responsibility of those making it, not merely those questioning it
