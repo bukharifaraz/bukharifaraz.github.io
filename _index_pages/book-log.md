@@ -8,6 +8,13 @@ title: Book Log
 <ol>
 
 <li>
+<div><b>The Story of Philosophy</b></div>
+	<div>~  Will Durant, 1926 <span style='color:gray'> (Dec '26) </span></div>
+</li>
+
+
+
+<li>
 <div><b>Philosophy of Science: A Very Short Introduction</b></div>
 	<div>~  Samir Okasha, 2002 <span style='color:gray'> (Sep '26) </span></div>
 </li>
